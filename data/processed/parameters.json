@@ -1,0 +1,42 @@
+{
+  "avg_seats_per_route": 119.0,
+  "n_fleet_rows": 39,
+  "base_fare_config": 248.78,
+  "base_fare_estimated_mean": 248.78,
+  "base_fare_estimated_median": 210.5,
+  "n_fare_observations": 22337,
+  "delay_probabilities_config": [
+    0.26,
+    0.25,
+    0.49
+  ],
+  "delay_probabilities_estimated": {
+    "n_gaps": 11316,
+    "p_0_1h": 0.2595,
+    "p_1_2h": 0.2517,
+    "p_2h_plus": 0.4888
+  },
+  "hotel_cost_config": 169.21,
+  "taxi_cost_config": 15.7,
+  "meal_cost_config": 30.0,
+  "hotel_cost_estimated": 169.21,
+  "taxi_cost_estimated": 15.7,
+  "n_hotels_within_5km": 21,
+  "class_multipliers": {
+    "Main": 1.0,
+    "Comfort": 1.42,
+    "First": 2.97
+  },
+  "class_fares": {
+    "Main": 248.78,
+    "Comfort": 353.27,
+    "First": 738.88
+  },
+  "class_expected_idb_penalty": {
+    "Main": 717.3,
+    "Comfort": 974.34,
+    "First": 1922.94
+  },
+  "extra_stay_cost": 214.91,
+  "random_seed": 42
+}

@@ -1,0 +1,10 @@
+Plane,Routes,Avg_Extra_First,Avg_Extra_Comfort,Avg_Extra_Main,Avg_Net_Gain,Total_Net_Gain
+Airbus A220-100 Passenger,1,0.0,1.0,5.0,1325.4,1325.4
+Airbus A220-300 Passenger,4,0.0,2.0,6.0,1784.7,7139.0
+Airbus A319,2,0.0,1.0,6.0,1564.1,3128.2
+Airbus A321,5,0.0,3.0,9.0,2655.8,13279.2
+Boeing 717,2,0.0,1.0,5.0,1344.6,2689.1
+Boeing 737,8,0.0,2.0,7.0,1945.6,15564.6
+Canadair RJ 900,9,0.0,1.0,3.0,910.0,8189.9
+Embraer 170,2,0.0,1.0,3.0,894.8,1789.6
+Embraer 175,6,0.0,1.0,3.0,910.0,5459.9

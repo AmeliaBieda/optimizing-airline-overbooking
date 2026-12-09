@@ -1,0 +1,10 @@
+plane model,Route_Count,Seats,Total_Capacity
+Airbus A220-100 Passenger,1,109,109
+Airbus A220-300 Passenger,4,130,520
+Airbus A319,2,132,264
+Airbus A321,5,194,970
+Boeing 717,2,110,220
+Boeing 737,8,160,1280
+Canadair RJ 900,9,76,684
+Embraer 170,2,69,138
+Embraer 175,6,76,456
